@@ -11,5 +11,6 @@ Use wget to get batch installation on a file
 
 
 You can use files as personal or educational needs
+
 copyright © 2019 redshadow900,
 this is free code, use at your own risk
