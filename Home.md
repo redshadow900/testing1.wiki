@@ -1,7 +1,7 @@
 Welcome to guide !
 
 
-**Please dont delete the credit, because I make the script every night after work**
+**Please dont delete the credit, because I made the script every night after work**
 
 **Support me by saying thank you or buying me coffee :))**
 
